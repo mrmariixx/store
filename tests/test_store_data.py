@@ -142,6 +142,18 @@ class TestExtras(unittest.TestCase):
         self.assertEqual(app["icon"], "/usr/share/raye-store/icons/horizon.png")
         self.assertTrue((DATA / "icons" / "horizon.png").is_file())
 
+    def test_xylarblox_comes_as_its_makers_deb(self):
+        for package, repo in (("xylarblox", "XylarBloxHQ/XylarBlox"),):
+            with self.subTest(package):
+                found = [a for a in extras() if a.get("package") == package]
+                self.assertEqual(len(found), 1)
+                app = found[0]
+                self.assertEqual(app["developer"], "Mrmariix")
+                self.assertEqual(app["homepage"], f"https://github.com/{repo}")
+                self.assertEqual(app["updates"]["github"], repo)
+                self.assertEqual(app["url"], f"https://github.com/{repo}/releases/download/v{app['version']}/"
+                                 + app["updates"]["asset"].replace("{version}", app["version"]))
+
     def test_foreign_architecture_list(self):
         listed = json.loads((DATA / "apt-foreign.json").read_text(encoding="utf-8"))["packages"]
         self.assertEqual(listed["steam-installer"]["architectures"], ["i386"])

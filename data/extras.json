@@ -342,6 +342,42 @@
             "categories": [
                 "Development"
             ]
+        },
+        {
+            "id": "org.xylarblox.XylarBlox",
+            "name": "XylarBlox",
+            "summary": {
+                "en": "Play Roblox and open Roblox Studio on Linux",
+                "fr": "Jouez à Roblox et ouvrez Roblox Studio sous Linux"
+            },
+            "description": {
+                "en": "<p>XylarBlox installs the macOS versions of Roblox and Roblox Studio and runs them through Rosemary, then keeps them up to date. Sign in with your Roblox account and join your games; Roblox links from your browser open in it too.</p><p>XylarBlox is made by Mrmariix and builds on Quadra. It is not made by Roblox, which can change its player at any time: a game may stop starting until XylarBlox catches up.</p>",
+                "fr": "<p>XylarBlox installe les versions macOS de Roblox et de Roblox Studio et les fait tourner grâce à Rosemary, puis les garde à jour. Connectez-vous avec votre compte Roblox et rejoignez vos jeux ; les liens Roblox de votre navigateur s'y ouvrent aussi.</p><p>XylarBlox est fait par Mrmariix, à partir de Quadra. Il n'est pas fait par Roblox, qui peut changer son lecteur à tout moment : un jeu peut alors ne plus démarrer jusqu'à ce que XylarBlox suive.</p>"
+            },
+            "icon": "/usr/share/raye-store/icons/xylarblox.png",
+            "developer": "Mrmariix",
+            "license": "GPL-3.0-only",
+            "homepage": "https://github.com/XylarBloxHQ/XylarBlox",
+            "keywords": [
+                "xylarblox",
+                "roblox",
+                "roblox studio",
+                "rosemary",
+                "games",
+                "launcher"
+            ],
+            "desktop": "org.xylarblox.XylarBlox.desktop",
+            "package": "xylarblox",
+            "version": "0.53.0",
+            "url": "https://github.com/XylarBloxHQ/XylarBlox/releases/download/v0.53.0/XylarBlox-v0.53.0-amd64.deb",
+            "sha256": "d629a44bb0ba4af3d0dffa1366f903512ebcf0326f8c7045f7ce8ea622e0b1fa",
+            "categories": [
+                "Game"
+            ],
+            "updates": {
+                "github": "XylarBloxHQ/XylarBlox",
+                "asset": "XylarBlox-v{version}-amd64.deb"
+            }
         }
     ],
     "retired": [
